@@ -1,0 +1,3606 @@
+[
+ {
+  "_id": "evt-000001",
+  "evento_id_mysql": 1,
+  "tipo": "CLIMA",
+  "fecha": {
+   "$date": "2026-06-04T22:56:12-05:00"
+  },
+  "minutos_demora": 5213,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 2
+  },
+  "contexto": {
+   "ruta": "Sincelejo - San Benito Abad",
+   "municipio": "San Benito Abad",
+   "placa": "NCJ802",
+   "tipo_vehiculo": "CAMION_NPR",
+   "conductor": "Rubén Arrieta Vergara",
+   "pedido": "CS-2026-00002"
+  },
+  "descripcion": "Lluvias intensas dejaron el camino destapado en mal estado",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.21461,
+    9.11919
+   ]
+  },
+  "detalle": {
+   "fenomeno": "aguacero",
+   "nivel_agua_cm": 50,
+   "via_destapada": false
+  }
+ },
+ {
+  "_id": "evt-000002",
+  "evento_id_mysql": 2,
+  "tipo": "CLIMA",
+  "fecha": {
+   "$date": "2026-06-07T13:35:13-05:00"
+  },
+  "minutos_demora": 5821,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 5
+  },
+  "contexto": {
+   "ruta": "Sincelejo - San Benito Abad",
+   "municipio": "San Benito Abad",
+   "placa": "RLS129",
+   "tipo_vehiculo": "CAMION_NPR",
+   "conductor": "Alberto Martínez Martínez",
+   "pedido": "CS-2026-00005"
+  },
+  "descripcion": "Tormenta eléctrica obligó a detener el vehículo por seguridad",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.27051,
+    9.1758
+   ]
+  },
+  "detalle": {
+   "fenomeno": "tormenta eléctrica",
+   "nivel_agua_cm": null,
+   "via_destapada": true
+  }
+ },
+ {
+  "_id": "evt-000003",
+  "evento_id_mysql": 3,
+  "tipo": "RETRASO",
+  "fecha": {
+   "$date": "2026-06-07T22:18:15-05:00"
+  },
+  "minutos_demora": 6619,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 8
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Corozal",
+   "municipio": "Corozal",
+   "placa": "WDH188",
+   "tipo_vehiculo": "CAMION_TURBO",
+   "conductor": "Pedro Paternina Olivera",
+   "pedido": "CS-2026-00008"
+  },
+  "descripcion": "Cliente pidió reprogramar la hora de recibo para la tarde",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.36281,
+    9.30925
+   ]
+  },
+  "detalle": {
+   "traza_gps": [
+    {
+     "lon": -75.36281,
+     "lat": 9.30925,
+     "minuto": 0
+    },
+    {
+     "lon": -75.35280999999999,
+     "lat": 9.31725,
+     "minuto": 15
+    },
+    {
+     "lon": -75.34281,
+     "lat": 9.32525,
+     "minuto": 30
+    },
+    {
+     "lon": -75.33281,
+     "lat": 9.33325,
+     "minuto": 45
+    }
+   ]
+  }
+ },
+ {
+  "_id": "evt-000004",
+  "evento_id_mysql": 4,
+  "tipo": "CLIMA",
+  "fecha": {
+   "$date": "2026-06-09T08:17:15-05:00"
+  },
+  "minutos_demora": 4661,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 10
+  },
+  "contexto": {
+   "ruta": "Sincelejo - San Onofre",
+   "municipio": "San Onofre",
+   "placa": "PZB293",
+   "tipo_vehiculo": "CAMION_TURBO",
+   "conductor": "Alberto Díaz Banquez",
+   "pedido": "CS-2026-00010"
+  },
+  "descripcion": "Inundación en la vía de La Mojana por creciente del río, el paso estuvo lento",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.43837,
+    9.44392
+   ]
+  },
+  "detalle": {
+   "fenomeno": "inundación",
+   "nivel_agua_cm": 50,
+   "via_destapada": true
+  }
+ },
+ {
+  "_id": "evt-000005",
+  "evento_id_mysql": 5,
+  "tipo": "PASO_PEAJE",
+  "fecha": {
+   "$date": "2026-06-11T07:05:53-05:00"
+  },
+  "minutos_demora": 5,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 15
+  },
+  "contexto": {
+   "ruta": "Sincelejo - San Marcos",
+   "municipio": "San Marcos",
+   "placa": "KEG498",
+   "tipo_vehiculo": "CAMION_NPR",
+   "conductor": "Rubén Arrieta Vergara",
+   "pedido": "CS-2026-00015"
+  },
+  "descripcion": "Registro de paso por peaje en ruta larga hacia La Mojana",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.30455,
+    9.07659
+   ]
+  },
+  "detalle": {
+   "peaje": "Peaje vía a La Mojana",
+   "valor_cop": 12900,
+   "categoria_vehiculo": "II"
+  }
+ },
+ {
+  "_id": "evt-000006",
+  "evento_id_mysql": 6,
+  "tipo": "DEVOLUCION_PARCIAL",
+  "fecha": {
+   "$date": "2026-06-11T08:42:40-05:00"
+  },
+  "minutos_demora": 30,
+  "referencia": {
+   "tipo": "entrega",
+   "id": 17
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Ovejas",
+   "municipio": "Ovejas",
+   "placa": "ARS138",
+   "tipo_vehiculo": "CAMIONETA_ESTACAS",
+   "conductor": "Jorge Salgado Sierra",
+   "pedido": "CS-2026-00017"
+  },
+  "descripcion": "Se devolvieron cajas que no cumplían la calidad pedida",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.24964,
+    9.49654
+   ]
+  },
+  "detalle": {
+   "motivo": "calidad no aceptada",
+   "firma_recibido": {
+    "nombre": "Recibe 6",
+    "imagen_url": "https://storage.conectasucre.co/firmas/evt-000006.png"
+   },
+   "fotos": [
+    "https://storage.conectasucre.co/evidencias/evt-000006-1.jpg"
+   ]
+  }
+ },
+ {
+  "_id": "evt-000007",
+  "evento_id_mysql": 7,
+  "tipo": "BLOQUEO_VIA",
+  "fecha": {
+   "$date": "2026-06-17T09:57:28-05:00"
+  },
+  "minutos_demora": 3254,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 21
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Ovejas",
+   "municipio": "Ovejas",
+   "placa": "TTM652",
+   "tipo_vehiculo": "CAMION_TURBO",
+   "conductor": "Pedro Mercado Salgado",
+   "pedido": "CS-2026-00021"
+  },
+  "descripcion": "Paso restringido por derrumbe parcial en la carretera, se habilitó un carril tras varias horas",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.2824,
+    9.45413
+   ]
+  },
+  "detalle": {
+   "causa": "manifestación comunitaria",
+   "demora_estimada_min": 3254,
+   "autoridad_informada": null
+  }
+ },
+ {
+  "_id": "evt-000008",
+  "evento_id_mysql": 8,
+  "tipo": "PASO_PEAJE",
+  "fecha": {
+   "$date": "2026-06-17T19:20:19-05:00"
+  },
+  "minutos_demora": 5,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 23
+  },
+  "contexto": {
+   "ruta": "Sincelejo - San Marcos",
+   "municipio": "San Marcos",
+   "placa": "RTH611",
+   "tipo_vehiculo": "CAMION_NPR",
+   "conductor": "Rubén Díaz Olivera",
+   "pedido": "CS-2026-00023"
+  },
+  "descripcion": "Paso por peaje de la Troncal de Occidente sin novedad",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.22644,
+    8.88551
+   ]
+  },
+  "detalle": {
+   "peaje": "Peaje de la Troncal de Occidente",
+   "valor_cop": 12900,
+   "categoria_vehiculo": "II"
+  }
+ },
+ {
+  "_id": "evt-000009",
+  "evento_id_mysql": 9,
+  "tipo": "CAMBIO_RUTA",
+  "fecha": {
+   "$date": "2026-06-18T00:58:22-05:00"
+  },
+  "minutos_demora": 3369,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 24
+  },
+  "contexto": {
+   "ruta": "Sincelejo - San Pedro",
+   "municipio": "San Pedro",
+   "placa": "KEG498",
+   "tipo_vehiculo": "CAMION_NPR",
+   "conductor": "Rubén Díaz Olivera",
+   "pedido": "CS-2026-00024"
+  },
+  "descripcion": "Se desvió por carretera alterna para evitar un bloqueo",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.18661,
+    9.36233
+   ]
+  },
+  "detalle": {
+   "traza_gps": [
+    {
+     "lon": -75.18661,
+     "lat": 9.36233,
+     "minuto": 0
+    },
+    {
+     "lon": -75.17661,
+     "lat": 9.37033,
+     "minuto": 15
+    },
+    {
+     "lon": -75.16661,
+     "lat": 9.37833,
+     "minuto": 30
+    },
+    {
+     "lon": -75.15661,
+     "lat": 9.38633,
+     "minuto": 45
+    }
+   ]
+  }
+ },
+ {
+  "_id": "evt-000010",
+  "evento_id_mysql": 10,
+  "tipo": "DEVOLUCION_PARCIAL",
+  "fecha": {
+   "$date": "2026-06-23T08:58:24-05:00"
+  },
+  "minutos_demora": 30,
+  "referencia": {
+   "tipo": "entrega",
+   "id": 30
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Corozal",
+   "municipio": "Corozal",
+   "placa": "TTM652",
+   "tipo_vehiculo": "CAMION_TURBO",
+   "conductor": "Wilmer Olivera Herrera",
+   "pedido": "CS-2026-00030"
+  },
+  "descripcion": "Devolución de producto refrigerado que llegó caliente",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.34829,
+    9.31114
+   ]
+  },
+  "detalle": {
+   "motivo": "empaque mojado",
+   "firma_recibido": {
+    "nombre": "Recibe 10",
+    "imagen_url": "https://storage.conectasucre.co/firmas/evt-000010.png"
+   },
+   "fotos": [
+    "https://storage.conectasucre.co/evidencias/evt-000010-1.jpg"
+   ]
+  }
+ },
+ {
+  "_id": "evt-000011",
+  "evento_id_mysql": 11,
+  "tipo": "CAMBIO_RUTA",
+  "fecha": {
+   "$date": "2026-06-24T02:54:07-05:00"
+  },
+  "minutos_demora": 6237,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 31
+  },
+  "contexto": {
+   "ruta": "Sincelejo - San Onofre",
+   "municipio": "San Onofre",
+   "placa": "VGT324",
+   "tipo_vehiculo": "CAMION_NPR",
+   "conductor": "Jorge Chamorro Sierra",
+   "pedido": "CS-2026-00031"
+  },
+  "descripcion": "Se desvió por carretera alterna para evitar un bloqueo",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.47635,
+    9.57426
+   ]
+  },
+  "detalle": {
+   "traza_gps": [
+    {
+     "lon": -75.47635,
+     "lat": 9.57426,
+     "minuto": 0
+    },
+    {
+     "lon": -75.46634999999999,
+     "lat": 9.58226,
+     "minuto": 15
+    },
+    {
+     "lon": -75.45635,
+     "lat": 9.59026,
+     "minuto": 30
+    },
+    {
+     "lon": -75.44635,
+     "lat": 9.59826,
+     "minuto": 45
+    },
+    {
+     "lon": -75.43634999999999,
+     "lat": 9.60626,
+     "minuto": 60
+    }
+   ]
+  }
+ },
+ {
+  "_id": "evt-000012",
+  "evento_id_mysql": 12,
+  "tipo": "PASO_PEAJE",
+  "fecha": {
+   "$date": "2026-07-02T09:05:57-05:00"
+  },
+  "minutos_demora": 5,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 40
+  },
+  "contexto": {
+   "ruta": "Sincelejo - San Marcos",
+   "municipio": "San Marcos",
+   "placa": "RLS129",
+   "tipo_vehiculo": "CAMION_NPR",
+   "conductor": "Rafael Paternina Olivera",
+   "pedido": "CS-2026-00040"
+  },
+  "descripcion": "Paso por peaje de la Troncal de Occidente sin novedad",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.23043,
+    8.89527
+   ]
+  },
+  "detalle": {
+   "peaje": "Peaje de la Troncal de Occidente",
+   "valor_cop": 12900,
+   "categoria_vehiculo": "II"
+  }
+ },
+ {
+  "_id": "evt-000013",
+  "evento_id_mysql": 13,
+  "tipo": "BLOQUEO_VIA",
+  "fecha": {
+   "$date": "2026-07-04T00:02:18-05:00"
+  },
+  "minutos_demora": 3509,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 43
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Palmito",
+   "municipio": "Palmito",
+   "placa": "ARS138",
+   "tipo_vehiculo": "CAMIONETA_ESTACAS",
+   "conductor": "Hernán Vergara Vergara",
+   "pedido": "CS-2026-00043"
+  },
+  "descripcion": "Paso restringido por derrumbe parcial en la carretera, se habilitó un carril tras varias horas",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.47297,
+    9.31957
+   ]
+  },
+  "detalle": {
+   "causa": "manifestación comunitaria",
+   "demora_estimada_min": 3509,
+   "autoridad_informada": null
+  }
+ },
+ {
+  "_id": "evt-000014",
+  "evento_id_mysql": 14,
+  "tipo": "DEVOLUCION_PARCIAL",
+  "fecha": {
+   "$date": "2026-07-06T11:30:00-05:00"
+  },
+  "minutos_demora": 30,
+  "referencia": {
+   "tipo": "entrega",
+   "id": 43
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Palmito",
+   "municipio": "Palmito",
+   "placa": "ARS138",
+   "tipo_vehiculo": "CAMIONETA_ESTACAS",
+   "conductor": "Hernán Vergara Vergara",
+   "pedido": "CS-2026-00043"
+  },
+  "descripcion": "Devolución de producto refrigerado que llegó caliente",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.44602,
+    9.31424
+   ]
+  },
+  "detalle": {
+   "motivo": "empaque mojado",
+   "firma_recibido": {
+    "nombre": "Recibe 14",
+    "imagen_url": "https://storage.conectasucre.co/firmas/evt-000014.png"
+   },
+   "fotos": [
+    "https://storage.conectasucre.co/evidencias/evt-000014-1.jpg"
+   ]
+  }
+ },
+ {
+  "_id": "evt-000015",
+  "evento_id_mysql": 15,
+  "tipo": "PASO_PEAJE",
+  "fecha": {
+   "$date": "2026-07-04T12:40:40-05:00"
+  },
+  "minutos_demora": 5,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 45
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Majagual",
+   "municipio": "Majagual",
+   "placa": "NCJ802",
+   "tipo_vehiculo": "CAMION_NPR",
+   "conductor": "Luis Olivera Contreras",
+   "pedido": "CS-2026-00045"
+  },
+  "descripcion": "Paso por peaje de la Troncal de Occidente sin novedad",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -74.93477,
+    8.848
+   ]
+  },
+  "detalle": {
+   "peaje": "Peaje vía a La Mojana",
+   "valor_cop": 13800,
+   "categoria_vehiculo": "III"
+  }
+ },
+ {
+  "_id": "evt-000016",
+  "evento_id_mysql": 16,
+  "tipo": "CAMBIO_RUTA",
+  "fecha": {
+   "$date": "2026-07-07T00:27:32-05:00"
+  },
+  "minutos_demora": 3727,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 49
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Chalán",
+   "municipio": "Chalán",
+   "placa": "NCJ802",
+   "tipo_vehiculo": "CAMION_NPR",
+   "conductor": "Rubén Díaz Olivera",
+   "pedido": "CS-2026-00049"
+  },
+  "descripcion": "Se desvió por carretera alterna para evitar un bloqueo",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.34387,
+    9.46122
+   ]
+  },
+  "detalle": {
+   "traza_gps": [
+    {
+     "lon": -75.34387,
+     "lat": 9.46122,
+     "minuto": 0
+    },
+    {
+     "lon": -75.33386999999999,
+     "lat": 9.46922,
+     "minuto": 15
+    },
+    {
+     "lon": -75.32387,
+     "lat": 9.47722,
+     "minuto": 30
+    },
+    {
+     "lon": -75.31387,
+     "lat": 9.48522,
+     "minuto": 45
+    },
+    {
+     "lon": -75.30386999999999,
+     "lat": 9.49322,
+     "minuto": 60
+    },
+    {
+     "lon": -75.29387,
+     "lat": 9.50122,
+     "minuto": 75
+    }
+   ]
+  }
+ },
+ {
+  "_id": "evt-000017",
+  "evento_id_mysql": 17,
+  "tipo": "PASO_PEAJE",
+  "fecha": {
+   "$date": "2026-07-10T23:30:21-05:00"
+  },
+  "minutos_demora": 5,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 53
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Majagual",
+   "municipio": "Majagual",
+   "placa": "NRM776",
+   "tipo_vehiculo": "CAMION_NPR",
+   "conductor": "Jorge Chamorro Sierra",
+   "pedido": "CS-2026-00053"
+  },
+  "descripcion": "Paso por peaje de la Troncal de Occidente sin novedad",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -74.99742,
+    8.9098
+   ]
+  },
+  "detalle": {
+   "peaje": "Peaje de la Troncal de Occidente",
+   "valor_cop": 12900,
+   "categoria_vehiculo": "II"
+  }
+ },
+ {
+  "_id": "evt-000018",
+  "evento_id_mysql": 18,
+  "tipo": "PASO_PEAJE",
+  "fecha": {
+   "$date": "2026-07-11T19:05:23-05:00"
+  },
+  "minutos_demora": 5,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 54
+  },
+  "contexto": {
+   "ruta": "Sincelejo - San Marcos",
+   "municipio": "San Marcos",
+   "placa": "EPA472",
+   "tipo_vehiculo": "FURGON_LIGERO",
+   "conductor": "Rafael Olivera Vergara",
+   "pedido": "CS-2026-00054"
+  },
+  "descripcion": "Paso por peaje con fila de vehículos de carga",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.30595,
+    9.08001
+   ]
+  },
+  "detalle": {
+   "peaje": "Peaje vía a La Mojana",
+   "valor_cop": 15200,
+   "categoria_vehiculo": "III"
+  }
+ },
+ {
+  "_id": "evt-000019",
+  "evento_id_mysql": 19,
+  "tipo": "DEVOLUCION_PARCIAL",
+  "fecha": {
+   "$date": "2026-07-13T05:36:38-05:00"
+  },
+  "minutos_demora": 30,
+  "referencia": {
+   "tipo": "entrega",
+   "id": 55
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Chalán",
+   "municipio": "Chalán",
+   "placa": "PZB293",
+   "tipo_vehiculo": "CAMION_TURBO",
+   "conductor": "Hernán Ricardo Banquez",
+   "pedido": "CS-2026-00055"
+  },
+  "descripcion": "Se devolvieron cajas que no cumplían la calidad pedida",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.32948,
+    9.50297
+   ]
+  },
+  "detalle": {
+   "motivo": "calidad no aceptada",
+   "firma_recibido": {
+    "nombre": "Recibe 19",
+    "imagen_url": "https://storage.conectasucre.co/firmas/evt-000019.png"
+   },
+   "fotos": [
+    "https://storage.conectasucre.co/evidencias/evt-000019-1.jpg"
+   ]
+  }
+ },
+ {
+  "_id": "evt-000020",
+  "evento_id_mysql": 20,
+  "tipo": "CAMBIO_RUTA",
+  "fecha": {
+   "$date": "2026-07-14T00:36:44-05:00"
+  },
+  "minutos_demora": 5112,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 57
+  },
+  "contexto": {
+   "ruta": "Sincelejo - El Roble",
+   "municipio": "El Roble",
+   "placa": "ARS138",
+   "tipo_vehiculo": "CAMIONETA_ESTACAS",
+   "conductor": "Rafael Mercado Sierra",
+   "pedido": "CS-2026-00057"
+  },
+  "descripcion": "Cambio de ruta por cierre de la vía principal, se tomó la variante",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.28235,
+    9.18913
+   ]
+  },
+  "detalle": {
+   "traza_gps": [
+    {
+     "lon": -75.28235,
+     "lat": 9.18913,
+     "minuto": 0
+    },
+    {
+     "lon": -75.27234999999999,
+     "lat": 9.19713,
+     "minuto": 15
+    },
+    {
+     "lon": -75.26235,
+     "lat": 9.20513,
+     "minuto": 30
+    }
+   ]
+  }
+ },
+ {
+  "_id": "evt-000021",
+  "evento_id_mysql": 21,
+  "tipo": "RETRASO",
+  "fecha": {
+   "$date": "2026-07-23T03:04:02-05:00"
+  },
+  "minutos_demora": 4553,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 68
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Palmito",
+   "municipio": "Palmito",
+   "placa": "VGT324",
+   "tipo_vehiculo": "CAMION_NPR",
+   "conductor": "Luis Mercado Olivera",
+   "pedido": "CS-2026-00068"
+  },
+  "descripcion": "Cliente pidió reprogramar la hora de recibo para la tarde",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.45105,
+    9.31523
+   ]
+  },
+  "detalle": {
+   "traza_gps": [
+    {
+     "lon": -75.45105,
+     "lat": 9.31523,
+     "minuto": 0
+    },
+    {
+     "lon": -75.44104999999999,
+     "lat": 9.323229999999999,
+     "minuto": 15
+    },
+    {
+     "lon": -75.43105,
+     "lat": 9.33123,
+     "minuto": 30
+    },
+    {
+     "lon": -75.42105,
+     "lat": 9.339229999999999,
+     "minuto": 45
+    },
+    {
+     "lon": -75.41104999999999,
+     "lat": 9.34723,
+     "minuto": 60
+    },
+    {
+     "lon": -75.40105,
+     "lat": 9.355229999999999,
+     "minuto": 75
+    }
+   ]
+  }
+ },
+ {
+  "_id": "evt-000022",
+  "evento_id_mysql": 22,
+  "tipo": "DEVOLUCION_PARCIAL",
+  "fecha": {
+   "$date": "2026-07-27T04:55:15-05:00"
+  },
+  "minutos_demora": 30,
+  "referencia": {
+   "tipo": "entrega",
+   "id": 70
+  },
+  "contexto": {
+   "ruta": "Sincelejo - El Roble",
+   "municipio": "El Roble",
+   "placa": "RTH611",
+   "tipo_vehiculo": "CAMION_NPR",
+   "conductor": "Rubén Díaz Olivera",
+   "pedido": "CS-2026-00071"
+  },
+  "descripcion": "Se devolvieron cajas que no cumplían la calidad pedida",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.31689,
+    9.22371
+   ]
+  },
+  "detalle": {
+   "motivo": "producto golpeado",
+   "firma_recibido": {
+    "nombre": "Recibe 22",
+    "imagen_url": "https://storage.conectasucre.co/firmas/evt-000022.png"
+   },
+   "fotos": [
+    "https://storage.conectasucre.co/evidencias/evt-000022-1.jpg"
+   ]
+  }
+ },
+ {
+  "_id": "evt-000023",
+  "evento_id_mysql": 23,
+  "tipo": "RETRASO",
+  "fecha": {
+   "$date": "2026-07-28T03:03:21-05:00"
+  },
+  "minutos_demora": 6047,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 74
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Tolú Viejo",
+   "municipio": "Tolú Viejo",
+   "placa": "KEG498",
+   "tipo_vehiculo": "CAMION_NPR",
+   "conductor": "Jorge Chamorro Sierra",
+   "pedido": "CS-2026-00074"
+  },
+  "descripcion": "Retraso por congestión en la entrada a Sincelejo por la Troncal de Occidente",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.41431,
+    9.36154
+   ]
+  },
+  "detalle": {
+   "traza_gps": [
+    {
+     "lon": -75.41431,
+     "lat": 9.36154,
+     "minuto": 0
+    },
+    {
+     "lon": -75.40431,
+     "lat": 9.369539999999999,
+     "minuto": 15
+    },
+    {
+     "lon": -75.39431,
+     "lat": 9.37754,
+     "minuto": 30
+    },
+    {
+     "lon": -75.38431,
+     "lat": 9.385539999999999,
+     "minuto": 45
+    },
+    {
+     "lon": -75.37431,
+     "lat": 9.39354,
+     "minuto": 60
+    },
+    {
+     "lon": -75.36431,
+     "lat": 9.401539999999999,
+     "minuto": 75
+    }
+   ]
+  }
+ },
+ {
+  "_id": "evt-000024",
+  "evento_id_mysql": 24,
+  "tipo": "PASO_PEAJE",
+  "fecha": {
+   "$date": "2026-07-29T22:20:24-05:00"
+  },
+  "minutos_demora": 5,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 76
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Majagual",
+   "municipio": "Majagual",
+   "placa": "NRM776",
+   "tipo_vehiculo": "CAMION_NPR",
+   "conductor": "Rubén Arrieta Vergara",
+   "pedido": "CS-2026-00076"
+  },
+  "descripcion": "Paso por peaje con fila de vehículos de carga",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -74.96949,
+    8.88225
+   ]
+  },
+  "detalle": {
+   "peaje": "Peaje de la Troncal de Occidente",
+   "valor_cop": 15200,
+   "categoria_vehiculo": "III"
+  }
+ },
+ {
+  "_id": "evt-000025",
+  "evento_id_mysql": 25,
+  "tipo": "DEVOLUCION_PARCIAL",
+  "fecha": {
+   "$date": "2026-07-30T07:30:46-05:00"
+  },
+  "minutos_demora": 30,
+  "referencia": {
+   "tipo": "entrega",
+   "id": 76
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Tolú Viejo",
+   "municipio": "Tolú Viejo",
+   "placa": "NCJ802",
+   "tipo_vehiculo": "CAMION_NPR",
+   "conductor": "Luis Mercado Olivera",
+   "pedido": "CS-2026-00077"
+  },
+  "descripcion": "Devolución parcial de mercancía por empaque mojado, el cliente firmó el recibido",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.41907,
+    9.37794
+   ]
+  },
+  "detalle": {
+   "motivo": "producto golpeado",
+   "firma_recibido": {
+    "nombre": "Recibe 25",
+    "imagen_url": "https://storage.conectasucre.co/firmas/evt-000025.png"
+   },
+   "fotos": [
+    "https://storage.conectasucre.co/evidencias/evt-000025-1.jpg"
+   ]
+  }
+ },
+ {
+  "_id": "evt-000026",
+  "evento_id_mysql": 26,
+  "tipo": "RETRASO",
+  "fecha": {
+   "$date": "2026-08-01T16:57:37-05:00"
+  },
+  "minutos_demora": 6904,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 82
+  },
+  "contexto": {
+   "ruta": "Sincelejo - San Pedro",
+   "municipio": "San Pedro",
+   "placa": "PTV781",
+   "tipo_vehiculo": "FURGON_LIGERO",
+   "conductor": "Yeison Martínez Tovar",
+   "pedido": "CS-2026-00082"
+  },
+  "descripcion": "Espera prolongada en el punto de entrega porque el almacén estaba cerrado",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.17908,
+    9.36439
+   ]
+  },
+  "detalle": {
+   "traza_gps": [
+    {
+     "lon": -75.17908,
+     "lat": 9.36439,
+     "minuto": 0
+    },
+    {
+     "lon": -75.16908,
+     "lat": 9.37239,
+     "minuto": 15
+    },
+    {
+     "lon": -75.15908,
+     "lat": 9.38039,
+     "minuto": 30
+    },
+    {
+     "lon": -75.14908,
+     "lat": 9.38839,
+     "minuto": 45
+    },
+    {
+     "lon": -75.13907999999999,
+     "lat": 9.39639,
+     "minuto": 60
+    },
+    {
+     "lon": -75.12908,
+     "lat": 9.40439,
+     "minuto": 75
+    }
+   ]
+  }
+ },
+ {
+  "_id": "evt-000027",
+  "evento_id_mysql": 27,
+  "tipo": "DEVOLUCION_PARCIAL",
+  "fecha": {
+   "$date": "2026-08-03T08:44:55-05:00"
+  },
+  "minutos_demora": 30,
+  "referencia": {
+   "tipo": "entrega",
+   "id": 82
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Santiago de Tolú",
+   "municipio": "Santiago de Tolú",
+   "placa": "NRM776",
+   "tipo_vehiculo": "CAMION_NPR",
+   "conductor": "Rafael Paternina Olivera",
+   "pedido": "CS-2026-00083"
+  },
+  "descripcion": "Se devolvieron cajas que no cumplían la calidad pedida",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.46045,
+    9.3795
+   ]
+  },
+  "detalle": {
+   "motivo": "empaque mojado",
+   "firma_recibido": {
+    "nombre": "Recibe 27",
+    "imagen_url": "https://storage.conectasucre.co/firmas/evt-000027.png"
+   },
+   "fotos": [
+    "https://storage.conectasucre.co/evidencias/evt-000027-1.jpg"
+   ]
+  }
+ },
+ {
+  "_id": "evt-000028",
+  "evento_id_mysql": 28,
+  "tipo": "CAMBIO_RUTA",
+  "fecha": {
+   "$date": "2026-08-07T17:35:38-05:00"
+  },
+  "minutos_demora": 5307,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 90
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Galeras",
+   "municipio": "Galeras",
+   "placa": "RLS129",
+   "tipo_vehiculo": "CAMION_NPR",
+   "conductor": "Luis Olivera Contreras",
+   "pedido": "CS-2026-00090"
+  },
+  "descripcion": "Se desvió por carretera alterna para evitar un bloqueo",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.09468,
+    9.18023
+   ]
+  },
+  "detalle": {
+   "traza_gps": [
+    {
+     "lon": -75.09468,
+     "lat": 9.18023,
+     "minuto": 0
+    },
+    {
+     "lon": -75.08467999999999,
+     "lat": 9.188229999999999,
+     "minuto": 15
+    },
+    {
+     "lon": -75.07468,
+     "lat": 9.19623,
+     "minuto": 30
+    },
+    {
+     "lon": -75.06468,
+     "lat": 9.204229999999999,
+     "minuto": 45
+    },
+    {
+     "lon": -75.05467999999999,
+     "lat": 9.21223,
+     "minuto": 60
+    },
+    {
+     "lon": -75.04468,
+     "lat": 9.220229999999999,
+     "minuto": 75
+    }
+   ]
+  }
+ },
+ {
+  "_id": "evt-000029",
+  "evento_id_mysql": 29,
+  "tipo": "FALLA_MECANICA",
+  "fecha": {
+   "$date": "2026-08-09T04:36:01-05:00"
+  },
+  "minutos_demora": 4870,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 93
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Ovejas",
+   "municipio": "Ovejas",
+   "placa": "YEF443",
+   "tipo_vehiculo": "FURGON_LIGERO",
+   "conductor": "Yeison Martínez Tovar",
+   "pedido": "CS-2026-00093"
+  },
+  "descripcion": "Pinchazo de llanta trasera, se cambió con el repuesto y se continuó",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.27527,
+    9.46336
+   ]
+  },
+  "detalle": {
+   "componente": "radiador",
+   "requirio_grua": true,
+   "evidencias": [
+    {
+     "tipo": "foto",
+     "url": "https://storage.conectasucre.co/evidencias/evt-000029-1.jpg"
+    },
+    {
+     "tipo": "foto",
+     "url": "https://storage.conectasucre.co/evidencias/evt-000029-2.jpg"
+    },
+    {
+     "tipo": "foto",
+     "url": "https://storage.conectasucre.co/evidencias/evt-000029-3.jpg"
+    }
+   ]
+  }
+ },
+ {
+  "_id": "evt-000030",
+  "evento_id_mysql": 30,
+  "tipo": "FALLA_MECANICA",
+  "fecha": {
+   "$date": "2026-08-23T10:44:47-05:00"
+  },
+  "minutos_demora": 5935,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 105
+  },
+  "contexto": {
+   "ruta": "Sincelejo - El Roble",
+   "municipio": "El Roble",
+   "placa": "PZB293",
+   "tipo_vehiculo": "CAMION_TURBO",
+   "conductor": "Pedro Mercado Salgado",
+   "pedido": "CS-2026-00105"
+  },
+  "descripcion": "Falla en el sistema de refrigeración del radiador, se detuvo para reparación",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.29929,
+    9.20609
+   ]
+  },
+  "detalle": {
+   "componente": "correa del ventilador",
+   "requirio_grua": false,
+   "evidencias": [
+    {
+     "tipo": "foto",
+     "url": "https://storage.conectasucre.co/evidencias/evt-000030-1.jpg"
+    },
+    {
+     "tipo": "foto",
+     "url": "https://storage.conectasucre.co/evidencias/evt-000030-2.jpg"
+    }
+   ]
+  }
+ },
+ {
+  "_id": "evt-000031",
+  "evento_id_mysql": 31,
+  "tipo": "FALLA_MECANICA",
+  "fecha": {
+   "$date": "2026-08-24T16:03:47-05:00"
+  },
+  "minutos_demora": 7214,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 109
+  },
+  "contexto": {
+   "ruta": "Sincelejo - El Roble",
+   "municipio": "El Roble",
+   "placa": "DLE177",
+   "tipo_vehiculo": "CAMIONETA_ESTACAS",
+   "conductor": "Jorge Salgado Sierra",
+   "pedido": "CS-2026-00109"
+  },
+  "descripcion": "Se recalentaron los frenos en la bajada y hubo que esperar a que enfriaran",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.30233,
+    9.20914
+   ]
+  },
+  "detalle": {
+   "componente": "frenos",
+   "requirio_grua": false,
+   "evidencias": [
+    {
+     "tipo": "foto",
+     "url": "https://storage.conectasucre.co/evidencias/evt-000031-1.jpg"
+    },
+    {
+     "tipo": "foto",
+     "url": "https://storage.conectasucre.co/evidencias/evt-000031-2.jpg"
+    }
+   ]
+  }
+ },
+ {
+  "_id": "evt-000032",
+  "evento_id_mysql": 32,
+  "tipo": "CLIMA",
+  "fecha": {
+   "$date": "2026-08-26T21:47:18-05:00"
+  },
+  "minutos_demora": 6455,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 111
+  },
+  "contexto": {
+   "ruta": "Sincelejo - San Benito Abad",
+   "municipio": "San Benito Abad",
+   "placa": "NBD504",
+   "tipo_vehiculo": "FURGON_LIGERO",
+   "conductor": "Luis Tovar Ricardo",
+   "pedido": "CS-2026-00111"
+  },
+  "descripcion": "Tormenta eléctrica obligó a detener el vehículo por seguridad",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.2816,
+    9.18703
+   ]
+  },
+  "detalle": {
+   "fenomeno": "inundación",
+   "nivel_agua_cm": 35,
+   "via_destapada": true
+  }
+ },
+ {
+  "_id": "evt-000033",
+  "evento_id_mysql": 33,
+  "tipo": "RETRASO",
+  "fecha": {
+   "$date": "2026-08-27T12:07:54-05:00"
+  },
+  "minutos_demora": 4560,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 112
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Ovejas",
+   "municipio": "Ovejas",
+   "placa": "EPA472",
+   "tipo_vehiculo": "FURGON_LIGERO",
+   "conductor": "Yeison Martínez Tovar",
+   "pedido": "CS-2026-00112"
+  },
+  "descripcion": "Cliente pidió reprogramar la hora de recibo para la tarde",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.33463,
+    9.38649
+   ]
+  },
+  "detalle": {
+   "traza_gps": [
+    {
+     "lon": -75.33463,
+     "lat": 9.38649,
+     "minuto": 0
+    },
+    {
+     "lon": -75.32463,
+     "lat": 9.39449,
+     "minuto": 15
+    },
+    {
+     "lon": -75.31463000000001,
+     "lat": 9.40249,
+     "minuto": 30
+    }
+   ]
+  }
+ },
+ {
+  "_id": "evt-000034",
+  "evento_id_mysql": 34,
+  "tipo": "DEVOLUCION_PARCIAL",
+  "fecha": {
+   "$date": "2026-09-04T11:44:15-05:00"
+  },
+  "minutos_demora": 30,
+  "referencia": {
+   "tipo": "entrega",
+   "id": 122
+  },
+  "contexto": {
+   "ruta": "Sincelejo - El Roble",
+   "municipio": "El Roble",
+   "placa": "LZV528",
+   "tipo_vehiculo": "FURGON_LIGERO",
+   "conductor": "Rafael Olivera Vergara",
+   "pedido": "CS-2026-00125"
+  },
+  "descripcion": "Devolución parcial de mercancía por empaque mojado, el cliente firmó el recibido",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.31041,
+    9.21722
+   ]
+  },
+  "detalle": {
+   "motivo": "producto golpeado",
+   "firma_recibido": {
+    "nombre": "Recibe 34",
+    "imagen_url": "https://storage.conectasucre.co/firmas/evt-000034.png"
+   },
+   "fotos": [
+    "https://storage.conectasucre.co/evidencias/evt-000034-1.jpg"
+   ]
+  }
+ },
+ {
+  "_id": "evt-000035",
+  "evento_id_mysql": 35,
+  "tipo": "DEVOLUCION_PARCIAL",
+  "fecha": {
+   "$date": "2026-09-04T17:32:21-05:00"
+  },
+  "minutos_demora": 30,
+  "referencia": {
+   "tipo": "entrega",
+   "id": 123
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Palmito",
+   "municipio": "Palmito",
+   "placa": "WDH188",
+   "tipo_vehiculo": "CAMION_TURBO",
+   "conductor": "Hernán Ricardo Banquez",
+   "pedido": "CS-2026-00126"
+  },
+  "descripcion": "Devolución parcial de mercancía por empaque mojado, el cliente firmó el recibido",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.45202,
+    9.31542
+   ]
+  },
+  "detalle": {
+   "motivo": "empaque mojado",
+   "firma_recibido": {
+    "nombre": "Recibe 35",
+    "imagen_url": "https://storage.conectasucre.co/firmas/evt-000035.png"
+   },
+   "fotos": [
+    "https://storage.conectasucre.co/evidencias/evt-000035-1.jpg"
+   ]
+  }
+ },
+ {
+  "_id": "evt-000036",
+  "evento_id_mysql": 36,
+  "tipo": "DIFICULTAD_ACCESO",
+  "fecha": {
+   "$date": "2026-09-05T21:07:57-05:00"
+  },
+  "minutos_demora": 120,
+  "referencia": {
+   "tipo": "entrega",
+   "id": 125
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Corozal",
+   "municipio": "Corozal",
+   "placa": "DRR824",
+   "tipo_vehiculo": "CAMIONETA_ESTACAS",
+   "conductor": "Carlos Ricardo Salgado",
+   "pedido": "CS-2026-00128"
+  },
+  "descripcion": "La dirección de entrega no coincidía y el destinatario no contestaba",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.3415,
+    9.31203
+   ]
+  },
+  "detalle": {
+   "tipo_via": "urbana",
+   "intentos": 1
+  }
+ },
+ {
+  "_id": "evt-000037",
+  "evento_id_mysql": 37,
+  "tipo": "PASO_PEAJE",
+  "fecha": {
+   "$date": "2026-09-10T10:30:13-05:00"
+  },
+  "minutos_demora": 5,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 134
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Guaranda",
+   "municipio": "Guaranda",
+   "placa": "NXL595",
+   "tipo_vehiculo": "CAMION_TURBO",
+   "conductor": "Pedro Paternina Olivera",
+   "pedido": "CS-2026-00135"
+  },
+  "descripcion": "Registro de paso por peaje en ruta larga hacia La Mojana",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.0536,
+    8.96997
+   ]
+  },
+  "detalle": {
+   "peaje": "Peaje vía a La Mojana",
+   "valor_cop": 15200,
+   "categoria_vehiculo": "III"
+  }
+ },
+ {
+  "_id": "evt-000038",
+  "evento_id_mysql": 38,
+  "tipo": "BLOQUEO_VIA",
+  "fecha": {
+   "$date": "2026-09-12T08:55:42-05:00"
+  },
+  "minutos_demora": 4200,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 135
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Coveñas",
+   "municipio": "Coveñas",
+   "placa": "NCJ802",
+   "tipo_vehiculo": "CAMION_NPR",
+   "conductor": "Luis Olivera Contreras",
+   "pedido": "CS-2026-00136"
+  },
+  "descripcion": "Vía cerrada por protesta de mototaxistas en la entrada del municipio",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.63179,
+    9.38745
+   ]
+  },
+  "detalle": {
+   "causa": "accidente de terceros",
+   "demora_estimada_min": 4200,
+   "autoridad_informada": null
+  }
+ },
+ {
+  "_id": "evt-000039",
+  "evento_id_mysql": 39,
+  "tipo": "CLIMA",
+  "fecha": {
+   "$date": "2026-09-13T08:59:17-05:00"
+  },
+  "minutos_demora": 6201,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 136
+  },
+  "contexto": {
+   "ruta": "Sincelejo - El Roble",
+   "municipio": "El Roble",
+   "placa": "TTM652",
+   "tipo_vehiculo": "CAMION_TURBO",
+   "conductor": "Pedro Mercado Salgado",
+   "pedido": "CS-2026-00137"
+  },
+  "descripcion": "Tormenta eléctrica obligó a detener el vehículo por seguridad",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.30308,
+    9.20989
+   ]
+  },
+  "detalle": {
+   "fenomeno": "inundación",
+   "nivel_agua_cm": 35,
+   "via_destapada": false
+  }
+ },
+ {
+  "_id": "evt-000040",
+  "evento_id_mysql": 40,
+  "tipo": "CAMBIO_RUTA",
+  "fecha": {
+   "$date": "2026-09-17T15:35:58-05:00"
+  },
+  "minutos_demora": 5566,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 143
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Palmito",
+   "municipio": "Palmito",
+   "placa": "VGT324",
+   "tipo_vehiculo": "CAMION_NPR",
+   "conductor": "Alberto Martínez Martínez",
+   "pedido": "CS-2026-00145"
+  },
+  "descripcion": "Se desvió por carretera alterna para evitar un bloqueo",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.47366,
+    9.3197
+   ]
+  },
+  "detalle": {
+   "traza_gps": [
+    {
+     "lon": -75.47366,
+     "lat": 9.3197,
+     "minuto": 0
+    },
+    {
+     "lon": -75.46365999999999,
+     "lat": 9.327699999999998,
+     "minuto": 15
+    },
+    {
+     "lon": -75.45366,
+     "lat": 9.3357,
+     "minuto": 30
+    },
+    {
+     "lon": -75.44366,
+     "lat": 9.343699999999998,
+     "minuto": 45
+    }
+   ]
+  }
+ },
+ {
+  "_id": "evt-000041",
+  "evento_id_mysql": 41,
+  "tipo": "PASO_PEAJE",
+  "fecha": {
+   "$date": "2026-09-17T09:00:15-05:00"
+  },
+  "minutos_demora": 5,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 144
+  },
+  "contexto": {
+   "ruta": "Sincelejo - San Marcos",
+   "municipio": "San Marcos",
+   "placa": "UYZ189",
+   "tipo_vehiculo": "CAMIONETA_ESTACAS",
+   "conductor": "Jorge Salgado Sierra",
+   "pedido": "CS-2026-00146"
+  },
+  "descripcion": "Paso por peaje de la Troncal de Occidente sin novedad",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.29505,
+    9.05334
+   ]
+  },
+  "detalle": {
+   "peaje": "Peaje de la Troncal de Occidente",
+   "valor_cop": 12900,
+   "categoria_vehiculo": "II"
+  }
+ },
+ {
+  "_id": "evt-000042",
+  "evento_id_mysql": 42,
+  "tipo": "CLIMA",
+  "fecha": {
+   "$date": "2026-09-17T11:25:30-05:00"
+  },
+  "minutos_demora": 7044,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 144
+  },
+  "contexto": {
+   "ruta": "Sincelejo - San Marcos",
+   "municipio": "San Marcos",
+   "placa": "UYZ189",
+   "tipo_vehiculo": "CAMIONETA_ESTACAS",
+   "conductor": "Jorge Salgado Sierra",
+   "pedido": "CS-2026-00146"
+  },
+  "descripcion": "Tormenta eléctrica obligó a detener el vehículo por seguridad",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.21492,
+    8.85733
+   ]
+  },
+  "detalle": {
+   "fenomeno": "aguacero",
+   "nivel_agua_cm": 50,
+   "via_destapada": false
+  }
+ },
+ {
+  "_id": "evt-000043",
+  "evento_id_mysql": 43,
+  "tipo": "CLIMA",
+  "fecha": {
+   "$date": "2026-09-22T03:55:40-05:00"
+  },
+  "minutos_demora": 6373,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 150
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Los Palmitos",
+   "municipio": "Los Palmitos",
+   "placa": "KEG498",
+   "tipo_vehiculo": "CAMION_NPR",
+   "conductor": "Rubén Arrieta Vergara",
+   "pedido": "CS-2026-00152"
+  },
+  "descripcion": "Lluvias intensas dejaron el camino destapado en mal estado",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.3447,
+    9.33528
+   ]
+  },
+  "detalle": {
+   "fenomeno": "inundación",
+   "nivel_agua_cm": null,
+   "via_destapada": true
+  }
+ },
+ {
+  "_id": "evt-000044",
+  "evento_id_mysql": 44,
+  "tipo": "DEVOLUCION_PARCIAL",
+  "fecha": {
+   "$date": "2026-09-25T04:09:34-05:00"
+  },
+  "minutos_demora": 30,
+  "referencia": {
+   "tipo": "entrega",
+   "id": 147
+  },
+  "contexto": {
+   "ruta": "Sincelejo - San Benito Abad",
+   "municipio": "San Benito Abad",
+   "placa": "VGT324",
+   "tipo_vehiculo": "CAMION_NPR",
+   "conductor": "Rubén Díaz Olivera",
+   "pedido": "CS-2026-00153"
+  },
+  "descripcion": "Se devolvieron cajas que no cumplían la calidad pedida",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.16775,
+    9.07173
+   ]
+  },
+  "detalle": {
+   "motivo": "calidad no aceptada",
+   "firma_recibido": {
+    "nombre": "Recibe 44",
+    "imagen_url": "https://storage.conectasucre.co/firmas/evt-000044.png"
+   },
+   "fotos": [
+    "https://storage.conectasucre.co/evidencias/evt-000044-1.jpg"
+   ]
+  }
+ },
+ {
+  "_id": "evt-000045",
+  "evento_id_mysql": 45,
+  "tipo": "CAMBIO_RUTA",
+  "fecha": {
+   "$date": "2026-09-25T23:10:50-05:00"
+  },
+  "minutos_demora": 6575,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 153
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Palmito",
+   "municipio": "Palmito",
+   "placa": "FVW852",
+   "tipo_vehiculo": "FURGON_LIGERO",
+   "conductor": "Hernán Díaz Ricardo",
+   "pedido": "CS-2026-00155"
+  },
+  "descripcion": "Cambio de ruta por cierre de la vía principal, se tomó la variante",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.48968,
+    9.32287
+   ]
+  },
+  "detalle": {
+   "traza_gps": [
+    {
+     "lon": -75.48968,
+     "lat": 9.32287,
+     "minuto": 0
+    },
+    {
+     "lon": -75.47968,
+     "lat": 9.330869999999999,
+     "minuto": 15
+    },
+    {
+     "lon": -75.46968000000001,
+     "lat": 9.33887,
+     "minuto": 30
+    },
+    {
+     "lon": -75.45968,
+     "lat": 9.34687,
+     "minuto": 45
+    }
+   ]
+  }
+ },
+ {
+  "_id": "evt-000046",
+  "evento_id_mysql": 46,
+  "tipo": "FALLA_MECANICA",
+  "fecha": {
+   "$date": "2026-09-26T10:25:53-05:00"
+  },
+  "minutos_demora": 3144,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 156
+  },
+  "contexto": {
+   "ruta": "Sincelejo - El Roble",
+   "municipio": "El Roble",
+   "placa": "EPA472",
+   "tipo_vehiculo": "FURGON_LIGERO",
+   "conductor": "Alberto Ricardo Chamorro",
+   "pedido": "CS-2026-00158"
+  },
+  "descripcion": "Pinchazo de llanta trasera, se cambió con el repuesto y se continuó",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.25294,
+    9.1597
+   ]
+  },
+  "detalle": {
+   "componente": "correa del ventilador",
+   "requirio_grua": false,
+   "evidencias": [
+    {
+     "tipo": "foto",
+     "url": "https://storage.conectasucre.co/evidencias/evt-000046-1.jpg"
+    },
+    {
+     "tipo": "foto",
+     "url": "https://storage.conectasucre.co/evidencias/evt-000046-2.jpg"
+    },
+    {
+     "tipo": "foto",
+     "url": "https://storage.conectasucre.co/evidencias/evt-000046-3.jpg"
+    }
+   ]
+  }
+ },
+ {
+  "_id": "evt-000047",
+  "evento_id_mysql": 47,
+  "tipo": "DEVOLUCION_PARCIAL",
+  "fecha": {
+   "$date": "2026-09-28T02:26:59-05:00"
+  },
+  "minutos_demora": 30,
+  "referencia": {
+   "tipo": "entrega",
+   "id": 153
+  },
+  "contexto": {
+   "ruta": "Sincelejo - San Pedro",
+   "municipio": "San Pedro",
+   "placa": "WDH188",
+   "tipo_vehiculo": "CAMION_TURBO",
+   "conductor": "Wilmer Olivera Herrera",
+   "pedido": "CS-2026-00160"
+  },
+  "descripcion": "El cliente devolvió parte del pedido porque llegó golpeado",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.16272,
+    9.36885
+   ]
+  },
+  "detalle": {
+   "motivo": "empaque mojado",
+   "firma_recibido": {
+    "nombre": "Recibe 47",
+    "imagen_url": "https://storage.conectasucre.co/firmas/evt-000047.png"
+   },
+   "fotos": [
+    "https://storage.conectasucre.co/evidencias/evt-000047-1.jpg"
+   ]
+  }
+ },
+ {
+  "_id": "evt-000048",
+  "evento_id_mysql": 48,
+  "tipo": "PASO_PEAJE",
+  "fecha": {
+   "$date": "2026-09-30T03:40:39-05:00"
+  },
+  "minutos_demora": 5,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 160
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Majagual",
+   "municipio": "Majagual",
+   "placa": "NCJ802",
+   "tipo_vehiculo": "CAMION_NPR",
+   "conductor": "Luis Olivera Contreras",
+   "pedido": "CS-2026-00162"
+  },
+  "descripcion": "Paso por peaje de la Troncal de Occidente sin novedad",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -74.95325,
+    8.86623
+   ]
+  },
+  "detalle": {
+   "peaje": "Peaje vía a La Mojana",
+   "valor_cop": 13800,
+   "categoria_vehiculo": "III"
+  }
+ },
+ {
+  "_id": "evt-000049",
+  "evento_id_mysql": 49,
+  "tipo": "CLIMA",
+  "fecha": {
+   "$date": "2026-10-01T04:17:03-05:00"
+  },
+  "minutos_demora": 7811,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 162
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Majagual",
+   "municipio": "Majagual",
+   "placa": "LZV528",
+   "tipo_vehiculo": "FURGON_LIGERO",
+   "conductor": "Alberto Ricardo Chamorro",
+   "pedido": "CS-2026-00164"
+  },
+  "descripcion": "Lluvias intensas dejaron el camino destapado en mal estado",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -74.9823,
+    8.89489
+   ]
+  },
+  "detalle": {
+   "fenomeno": "inundación",
+   "nivel_agua_cm": 50,
+   "via_destapada": true
+  }
+ },
+ {
+  "_id": "evt-000050",
+  "evento_id_mysql": 50,
+  "tipo": "CAMBIO_RUTA",
+  "fecha": {
+   "$date": "2026-10-01T20:08:13-05:00"
+  },
+  "minutos_demora": 6806,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 163
+  },
+  "contexto": {
+   "ruta": "Sincelejo - San Benito Abad",
+   "municipio": "San Benito Abad",
+   "placa": "DRR824",
+   "tipo_vehiculo": "CAMIONETA_ESTACAS",
+   "conductor": "Jorge Salgado Sierra",
+   "pedido": "CS-2026-00165"
+  },
+  "descripcion": "Cambio de ruta por cierre de la vía principal, se tomó la variante",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.27164,
+    9.17694
+   ]
+  },
+  "detalle": {
+   "traza_gps": [
+    {
+     "lon": -75.27164,
+     "lat": 9.17694,
+     "minuto": 0
+    },
+    {
+     "lon": -75.26164,
+     "lat": 9.18494,
+     "minuto": 15
+    },
+    {
+     "lon": -75.25164000000001,
+     "lat": 9.19294,
+     "minuto": 30
+    },
+    {
+     "lon": -75.24164,
+     "lat": 9.20094,
+     "minuto": 45
+    }
+   ]
+  }
+ },
+ {
+  "_id": "evt-000051",
+  "evento_id_mysql": 51,
+  "tipo": "PASO_PEAJE",
+  "fecha": {
+   "$date": "2026-10-01T21:10:41-05:00"
+  },
+  "minutos_demora": 5,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 164
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Majagual",
+   "municipio": "Majagual",
+   "placa": "VGT324",
+   "tipo_vehiculo": "CAMION_NPR",
+   "conductor": "Rubén Arrieta Vergara",
+   "pedido": "CS-2026-00166"
+  },
+  "descripcion": "Registro de paso por peaje en ruta larga hacia La Mojana",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -74.96069,
+    8.87357
+   ]
+  },
+  "detalle": {
+   "peaje": "Peaje de la Troncal de Occidente",
+   "valor_cop": 13800,
+   "categoria_vehiculo": "II"
+  }
+ },
+ {
+  "_id": "evt-000052",
+  "evento_id_mysql": 52,
+  "tipo": "CLIMA",
+  "fecha": {
+   "$date": "2026-10-05T01:10:22-05:00"
+  },
+  "minutos_demora": 6636,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 167
+  },
+  "contexto": {
+   "ruta": "Sincelejo - San Benito Abad",
+   "municipio": "San Benito Abad",
+   "placa": "WNS494",
+   "tipo_vehiculo": "CAMIONETA_ESTACAS",
+   "conductor": "Edwin Vergara Gómez",
+   "pedido": "CS-2026-00169"
+  },
+  "descripcion": "Tormenta eléctrica obligó a detener el vehículo por seguridad",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.26385,
+    9.16906
+   ]
+  },
+  "detalle": {
+   "fenomeno": "tormenta eléctrica",
+   "nivel_agua_cm": 20,
+   "via_destapada": false
+  }
+ },
+ {
+  "_id": "evt-000053",
+  "evento_id_mysql": 53,
+  "tipo": "PASO_PEAJE",
+  "fecha": {
+   "$date": "2026-10-05T11:00:14-05:00"
+  },
+  "minutos_demora": 5,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 168
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Majagual",
+   "municipio": "Majagual",
+   "placa": "LZV528",
+   "tipo_vehiculo": "FURGON_LIGERO",
+   "conductor": "Yeison Martínez Tovar",
+   "pedido": "CS-2026-00170"
+  },
+  "descripcion": "Registro de paso por peaje en ruta larga hacia La Mojana",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -74.72447,
+    8.64059
+   ]
+  },
+  "detalle": {
+   "peaje": "Peaje de la Troncal de Occidente",
+   "valor_cop": 12900,
+   "categoria_vehiculo": "II"
+  }
+ },
+ {
+  "_id": "evt-000054",
+  "evento_id_mysql": 54,
+  "tipo": "DEVOLUCION_PARCIAL",
+  "fecha": {
+   "$date": "2026-10-04T23:17:29-05:00"
+  },
+  "minutos_demora": 30,
+  "referencia": {
+   "tipo": "entrega",
+   "id": 164
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Corozal",
+   "municipio": "Corozal",
+   "placa": "PTV781",
+   "tipo_vehiculo": "FURGON_LIGERO",
+   "conductor": "Rafael Olivera Vergara",
+   "pedido": "CS-2026-00171"
+  },
+  "descripcion": "Se devolvieron cajas que no cumplían la calidad pedida",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.32795,
+    9.31379
+   ]
+  },
+  "detalle": {
+   "motivo": "empaque mojado",
+   "firma_recibido": {
+    "nombre": "Recibe 54",
+    "imagen_url": "https://storage.conectasucre.co/firmas/evt-000054.png"
+   },
+   "fotos": [
+    "https://storage.conectasucre.co/evidencias/evt-000054-1.jpg"
+   ]
+  }
+ },
+ {
+  "_id": "evt-000055",
+  "evento_id_mysql": 55,
+  "tipo": "PASO_PEAJE",
+  "fecha": {
+   "$date": "2026-10-08T06:05:37-05:00"
+  },
+  "minutos_demora": 5,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 170
+  },
+  "contexto": {
+   "ruta": "Sincelejo - San Marcos",
+   "municipio": "San Marcos",
+   "placa": "KJR708",
+   "tipo_vehiculo": "CAMION_TURBO",
+   "conductor": "Wilmer Olivera Herrera",
+   "pedido": "CS-2026-00172"
+  },
+  "descripcion": "Paso por peaje con fila de vehículos de carga",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.21872,
+    8.86664
+   ]
+  },
+  "detalle": {
+   "peaje": "Peaje vía a La Mojana",
+   "valor_cop": 15200,
+   "categoria_vehiculo": "III"
+  }
+ },
+ {
+  "_id": "evt-000056",
+  "evento_id_mysql": 56,
+  "tipo": "CLIMA",
+  "fecha": {
+   "$date": "2026-10-21T08:56:57-05:00"
+  },
+  "minutos_demora": 4552,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 184
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Ovejas",
+   "municipio": "Ovejas",
+   "placa": "DLE177",
+   "tipo_vehiculo": "CAMIONETA_ESTACAS",
+   "conductor": "Jorge Salgado Sierra",
+   "pedido": "CS-2026-00187"
+  },
+  "descripcion": "Lluvias intensas dejaron el camino destapado en mal estado",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.29809,
+    9.43381
+   ]
+  },
+  "detalle": {
+   "fenomeno": "aguacero",
+   "nivel_agua_cm": 50,
+   "via_destapada": false
+  }
+ },
+ {
+  "_id": "evt-000057",
+  "evento_id_mysql": 57,
+  "tipo": "DEVOLUCION_PARCIAL",
+  "fecha": {
+   "$date": "2026-10-24T03:27:43-05:00"
+  },
+  "minutos_demora": 30,
+  "referencia": {
+   "tipo": "entrega",
+   "id": 184
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Guaranda",
+   "municipio": "Guaranda",
+   "placa": "PTV781",
+   "tipo_vehiculo": "FURGON_LIGERO",
+   "conductor": "Rafael Olivera Vergara",
+   "pedido": "CS-2026-00192"
+  },
+  "descripcion": "El cliente devolvió parte del pedido porque llegó golpeado",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -74.89883,
+    8.81946
+   ]
+  },
+  "detalle": {
+   "motivo": "producto golpeado",
+   "firma_recibido": {
+    "nombre": "Recibe 57",
+    "imagen_url": "https://storage.conectasucre.co/firmas/evt-000057.png"
+   },
+   "fotos": [
+    "https://storage.conectasucre.co/evidencias/evt-000057-1.jpg"
+   ]
+  }
+ },
+ {
+  "_id": "evt-000058",
+  "evento_id_mysql": 58,
+  "tipo": "CLIMA",
+  "fecha": {
+   "$date": "2026-10-25T08:43:12-05:00"
+  },
+  "minutos_demora": 5955,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 190
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Morroa",
+   "municipio": "Morroa",
+   "placa": "ARS138",
+   "tipo_vehiculo": "CAMIONETA_ESTACAS",
+   "conductor": "Carlos Ricardo Salgado",
+   "pedido": "CS-2026-00193"
+  },
+  "descripcion": "Lluvias intensas dejaron el camino destapado en mal estado",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.35313,
+    9.31863
+   ]
+  },
+  "detalle": {
+   "fenomeno": "aguacero",
+   "nivel_agua_cm": null,
+   "via_destapada": false
+  }
+ },
+ {
+  "_id": "evt-000059",
+  "evento_id_mysql": 59,
+  "tipo": "DEVOLUCION_PARCIAL",
+  "fecha": {
+   "$date": "2026-10-25T18:39:20-05:00"
+  },
+  "minutos_demora": 30,
+  "referencia": {
+   "tipo": "entrega",
+   "id": 186
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Tolú Viejo",
+   "municipio": "Tolú Viejo",
+   "placa": "PZB293",
+   "tipo_vehiculo": "CAMION_TURBO",
+   "conductor": "Wilmer Olivera Herrera",
+   "pedido": "CS-2026-00194"
+  },
+  "descripcion": "Devolución parcial de mercancía por empaque mojado, el cliente firmó el recibido",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.42921,
+    9.41283
+   ]
+  },
+  "detalle": {
+   "motivo": "producto golpeado",
+   "firma_recibido": {
+    "nombre": "Recibe 59",
+    "imagen_url": "https://storage.conectasucre.co/firmas/evt-000059.png"
+   },
+   "fotos": [
+    "https://storage.conectasucre.co/evidencias/evt-000059-1.jpg"
+   ]
+  }
+ },
+ {
+  "_id": "evt-000060",
+  "evento_id_mysql": 60,
+  "tipo": "BLOQUEO_VIA",
+  "fecha": {
+   "$date": "2026-10-30T05:51:55-05:00"
+  },
+  "minutos_demora": 4703,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 194
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Coveñas",
+   "municipio": "Coveñas",
+   "placa": "EPA472",
+   "tipo_vehiculo": "FURGON_LIGERO",
+   "conductor": "José Martínez Mercado",
+   "pedido": "CS-2026-00197"
+  },
+  "descripcion": "Bloqueo de la vía por manifestación de la comunidad, se esperó cerca de tres horas",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.62256,
+    9.38419
+   ]
+  },
+  "detalle": {
+   "causa": "protesta de mototaxistas",
+   "demora_estimada_min": 4703,
+   "autoridad_informada": null
+  }
+ },
+ {
+  "_id": "evt-000061",
+  "evento_id_mysql": 61,
+  "tipo": "CLIMA",
+  "fecha": {
+   "$date": "2026-11-02T23:40:41-05:00"
+  },
+  "minutos_demora": 3742,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 200
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Galeras",
+   "municipio": "Galeras",
+   "placa": "WDH188",
+   "tipo_vehiculo": "CAMION_TURBO",
+   "conductor": "Wilmer Olivera Herrera",
+   "pedido": "CS-2026-00203"
+  },
+  "descripcion": "Lluvias intensas dejaron el camino destapado en mal estado",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.28804,
+    9.25963
+   ]
+  },
+  "detalle": {
+   "fenomeno": "tormenta eléctrica",
+   "nivel_agua_cm": 35,
+   "via_destapada": true
+  }
+ },
+ {
+  "_id": "evt-000062",
+  "evento_id_mysql": 62,
+  "tipo": "FALLA_MECANICA",
+  "fecha": {
+   "$date": "2026-11-05T11:45:12-05:00"
+  },
+  "minutos_demora": 4491,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 202
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Coveñas",
+   "municipio": "Coveñas",
+   "placa": "FVW852",
+   "tipo_vehiculo": "FURGON_LIGERO",
+   "conductor": "Rafael Olivera Vergara",
+   "pedido": "CS-2026-00205"
+  },
+  "descripcion": "Falla en el sistema de refrigeración del radiador, se detuvo para reparación",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.57424,
+    9.3671
+   ]
+  },
+  "detalle": {
+   "componente": "radiador",
+   "requirio_grua": false,
+   "evidencias": [
+    {
+     "tipo": "foto",
+     "url": "https://storage.conectasucre.co/evidencias/evt-000062-1.jpg"
+    },
+    {
+     "tipo": "foto",
+     "url": "https://storage.conectasucre.co/evidencias/evt-000062-2.jpg"
+    }
+   ]
+  }
+ },
+ {
+  "_id": "evt-000063",
+  "evento_id_mysql": 63,
+  "tipo": "CAMBIO_RUTA",
+  "fecha": {
+   "$date": "2026-11-05T15:43:36-05:00"
+  },
+  "minutos_demora": 6801,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 203
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Santiago de Tolú",
+   "municipio": "Santiago de Tolú",
+   "placa": "NXL595",
+   "tipo_vehiculo": "CAMION_TURBO",
+   "conductor": "Alberto Díaz Banquez",
+   "pedido": "CS-2026-00206"
+  },
+  "descripcion": "Se desvió por carretera alterna para evitar un bloqueo",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.56067,
+    9.49915
+   ]
+  },
+  "detalle": {
+   "traza_gps": [
+    {
+     "lon": -75.56067,
+     "lat": 9.49915,
+     "minuto": 0
+    },
+    {
+     "lon": -75.55067,
+     "lat": 9.50715,
+     "minuto": 15
+    },
+    {
+     "lon": -75.54067,
+     "lat": 9.51515,
+     "minuto": 30
+    }
+   ]
+  }
+ },
+ {
+  "_id": "evt-000064",
+  "evento_id_mysql": 64,
+  "tipo": "DEVOLUCION_PARCIAL",
+  "fecha": {
+   "$date": "2026-11-06T00:44:56-05:00"
+  },
+  "minutos_demora": 30,
+  "referencia": {
+   "tipo": "entrega",
+   "id": 199
+  },
+  "contexto": {
+   "ruta": "Sincelejo - El Roble",
+   "municipio": "El Roble",
+   "placa": "LZV528",
+   "tipo_vehiculo": "FURGON_LIGERO",
+   "conductor": "José Martínez Mercado",
+   "pedido": "CS-2026-00207"
+  },
+  "descripcion": "Se devolvieron cajas que no cumplían la calidad pedida",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.25225,
+    9.159
+   ]
+  },
+  "detalle": {
+   "motivo": "producto golpeado",
+   "firma_recibido": {
+    "nombre": "Recibe 64",
+    "imagen_url": "https://storage.conectasucre.co/firmas/evt-000064.png"
+   },
+   "fotos": [
+    "https://storage.conectasucre.co/evidencias/evt-000064-1.jpg"
+   ]
+  }
+ },
+ {
+  "_id": "evt-000065",
+  "evento_id_mysql": 65,
+  "tipo": "DIFICULTAD_ACCESO",
+  "fecha": {
+   "$date": "2026-11-07T00:11:51-05:00"
+  },
+  "minutos_demora": 120,
+  "referencia": {
+   "tipo": "entrega",
+   "id": 202
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Santiago de Tolú",
+   "municipio": "Santiago de Tolú",
+   "placa": "ARS138",
+   "tipo_vehiculo": "CAMIONETA_ESTACAS",
+   "conductor": "Jorge Salgado Sierra",
+   "pedido": "CS-2026-00210"
+  },
+  "descripcion": "El puente de madera de la vereda no soporta el peso del camión",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.50999,
+    9.43864
+   ]
+  },
+  "detalle": {
+   "tipo_via": "destapada",
+   "intentos": 2
+  }
+ },
+ {
+  "_id": "evt-000066",
+  "evento_id_mysql": 66,
+  "tipo": "RETRASO",
+  "fecha": {
+   "$date": "2026-11-09T11:46:11-05:00"
+  },
+  "minutos_demora": 2670,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 211
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Colosó",
+   "municipio": "Colosó",
+   "placa": "NRM776",
+   "tipo_vehiculo": "CAMION_NPR",
+   "conductor": "Rafael Paternina Olivera",
+   "pedido": "CS-2026-00214"
+  },
+  "descripcion": "Retraso por congestión en la entrada a Sincelejo por la Troncal de Occidente",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.36384,
+    9.44909
+   ]
+  },
+  "detalle": {
+   "traza_gps": [
+    {
+     "lon": -75.36384,
+     "lat": 9.44909,
+     "minuto": 0
+    },
+    {
+     "lon": -75.35383999999999,
+     "lat": 9.457089999999999,
+     "minuto": 15
+    },
+    {
+     "lon": -75.34384,
+     "lat": 9.46509,
+     "minuto": 30
+    },
+    {
+     "lon": -75.33384,
+     "lat": 9.47309,
+     "minuto": 45
+    },
+    {
+     "lon": -75.32383999999999,
+     "lat": 9.48109,
+     "minuto": 60
+    }
+   ]
+  }
+ },
+ {
+  "_id": "evt-000067",
+  "evento_id_mysql": 67,
+  "tipo": "CAMBIO_RUTA",
+  "fecha": {
+   "$date": "2026-11-13T09:11:23-05:00"
+  },
+  "minutos_demora": 3031,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 215
+  },
+  "contexto": {
+   "ruta": "Sincelejo - El Roble",
+   "municipio": "El Roble",
+   "placa": "NRM776",
+   "tipo_vehiculo": "CAMION_NPR",
+   "conductor": "Rubén Díaz Olivera",
+   "pedido": "CS-2026-00218"
+  },
+  "descripcion": "Cambio de ruta por cierre de la vía principal, se tomó la variante",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.25952,
+    9.16628
+   ]
+  },
+  "detalle": {
+   "traza_gps": [
+    {
+     "lon": -75.25952,
+     "lat": 9.16628,
+     "minuto": 0
+    },
+    {
+     "lon": -75.24951999999999,
+     "lat": 9.17428,
+     "minuto": 15
+    },
+    {
+     "lon": -75.23952,
+     "lat": 9.18228,
+     "minuto": 30
+    },
+    {
+     "lon": -75.22952,
+     "lat": 9.19028,
+     "minuto": 45
+    }
+   ]
+  }
+ },
+ {
+  "_id": "evt-000068",
+  "evento_id_mysql": 68,
+  "tipo": "PASO_PEAJE",
+  "fecha": {
+   "$date": "2026-11-18T07:05:24-05:00"
+  },
+  "minutos_demora": 5,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 218
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Guaranda",
+   "municipio": "Guaranda",
+   "placa": "RTH611",
+   "tipo_vehiculo": "CAMION_NPR",
+   "conductor": "Rubén Arrieta Vergara",
+   "pedido": "CS-2026-00221"
+  },
+  "descripcion": "Paso por peaje de la Troncal de Occidente sin novedad",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -74.72316,
+    8.64863
+   ]
+  },
+  "detalle": {
+   "peaje": "Peaje vía a La Mojana",
+   "valor_cop": 15200,
+   "categoria_vehiculo": "II"
+  }
+ },
+ {
+  "_id": "evt-000069",
+  "evento_id_mysql": 69,
+  "tipo": "PASO_PEAJE",
+  "fecha": {
+   "$date": "2026-11-18T20:30:59-05:00"
+  },
+  "minutos_demora": 5,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 222
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Majagual",
+   "municipio": "Majagual",
+   "placa": "NBD504",
+   "tipo_vehiculo": "FURGON_LIGERO",
+   "conductor": "Rafael Olivera Vergara",
+   "pedido": "CS-2026-00236"
+  },
+  "descripcion": "Registro de paso por peaje en ruta larga hacia La Mojana",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.07255,
+    8.9839
+   ]
+  },
+  "detalle": {
+   "peaje": "Peaje vía a La Mojana",
+   "valor_cop": 13800,
+   "categoria_vehiculo": "II"
+  }
+ },
+ {
+  "_id": "evt-000070",
+  "evento_id_mysql": 70,
+  "tipo": "PASO_PEAJE",
+  "fecha": {
+   "$date": "2026-11-21T04:35:17-05:00"
+  },
+  "minutos_demora": 5,
+  "referencia": {
+   "tipo": "despacho",
+   "id": 225
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Majagual",
+   "municipio": "Majagual",
+   "placa": "PTV781",
+   "tipo_vehiculo": "FURGON_LIGERO",
+   "conductor": "Hernán Díaz Ricardo",
+   "pedido": "CS-2026-00246"
+  },
+  "descripcion": "Registro de paso por peaje en ruta larga hacia La Mojana",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -74.70558,
+    8.62196
+   ]
+  },
+  "detalle": {
+   "peaje": "Peaje vía a La Mojana",
+   "valor_cop": 13800,
+   "categoria_vehiculo": "III"
+  }
+ },
+ {
+  "_id": "evt-000071",
+  "evento_id_mysql": 71,
+  "tipo": "DIFICULTAD_ACCESO",
+  "fecha": {
+   "$date": "2026-10-20T23:00:00-05:00"
+  },
+  "minutos_demora": 240,
+  "referencia": {
+   "tipo": "ruta",
+   "id": 17
+  },
+  "contexto": {
+   "ruta": "Sincelejo - San Pedro",
+   "municipio": "San Pedro"
+  },
+  "descripcion": "La dirección de entrega no coincidía y el destinatario no contestaba",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.25917,
+    9.34253
+   ]
+  },
+  "detalle": {
+   "tipo_via": "puente de madera",
+   "intentos": 2
+  }
+ },
+ {
+  "_id": "evt-000072",
+  "evento_id_mysql": 72,
+  "tipo": "BLOQUEO_VIA",
+  "fecha": {
+   "$date": "2026-08-11T17:00:00-05:00"
+  },
+  "minutos_demora": 60,
+  "referencia": {
+   "tipo": "ruta",
+   "id": 18
+  },
+  "contexto": {
+   "ruta": "Sincelejo - El Roble",
+   "municipio": "El Roble"
+  },
+  "descripcion": "Vía cerrada por protesta de mototaxistas en la entrada del municipio",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.28254,
+    9.18933
+   ]
+  },
+  "detalle": {
+   "causa": "derrumbe",
+   "demora_estimada_min": 60,
+   "autoridad_informada": "Alcaldía"
+  }
+ },
+ {
+  "_id": "evt-000073",
+  "evento_id_mysql": 73,
+  "tipo": "BLOQUEO_VIA",
+  "fecha": {
+   "$date": "2026-06-06T16:00:00-05:00"
+  },
+  "minutos_demora": 30,
+  "referencia": {
+   "tipo": "ruta",
+   "id": 15
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Sincé",
+   "municipio": "Sincé"
+  },
+  "descripcion": "Vía cerrada por protesta de mototaxistas en la entrada del municipio",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.31023,
+    9.28342
+   ]
+  },
+  "detalle": {
+   "causa": "manifestación comunitaria",
+   "demora_estimada_min": 30,
+   "autoridad_informada": "Policía de Carreteras"
+  }
+ },
+ {
+  "_id": "evt-000074",
+  "evento_id_mysql": 74,
+  "tipo": "BLOQUEO_VIA",
+  "fecha": {
+   "$date": "2026-07-01T22:00:00-05:00"
+  },
+  "minutos_demora": 90,
+  "referencia": {
+   "tipo": "ruta",
+   "id": 21
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Majagual",
+   "municipio": "Majagual"
+  },
+  "descripcion": "Cierre temporal de la vía por accidente de otro vehículo",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -74.947,
+    8.86007
+   ]
+  },
+  "detalle": {
+   "causa": "derrumbe",
+   "demora_estimada_min": 90,
+   "autoridad_informada": "Policía de Carreteras"
+  }
+ },
+ {
+  "_id": "evt-000075",
+  "evento_id_mysql": 75,
+  "tipo": "DIFICULTAD_ACCESO",
+  "fecha": {
+   "$date": "2026-07-20T15:00:00-05:00"
+  },
+  "minutos_demora": 180,
+  "referencia": {
+   "tipo": "ruta",
+   "id": 20
+  },
+  "contexto": {
+   "ruta": "Sincelejo - San Benito Abad",
+   "municipio": "San Benito Abad"
+  },
+  "descripcion": "La dirección de entrega no coincidía y el destinatario no contestaba",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.1793,
+    9.08343
+   ]
+  },
+  "detalle": {
+   "tipo_via": "puente de madera",
+   "intentos": 1
+  }
+ },
+ {
+  "_id": "evt-000076",
+  "evento_id_mysql": 76,
+  "tipo": "CLIMA",
+  "fecha": {
+   "$date": "2026-08-07T15:00:00-05:00"
+  },
+  "minutos_demora": 60,
+  "referencia": {
+   "tipo": "ruta",
+   "id": 9
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Coveñas",
+   "municipio": "Coveñas"
+  },
+  "descripcion": "Lluvias intensas dejaron el camino destapado en mal estado",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.56347,
+    9.36329
+   ]
+  },
+  "detalle": {
+   "fenomeno": "tormenta eléctrica",
+   "nivel_agua_cm": 35,
+   "via_destapada": false
+  }
+ },
+ {
+  "_id": "evt-000077",
+  "evento_id_mysql": 77,
+  "tipo": "CAMBIO_RUTA",
+  "fecha": {
+   "$date": "2026-10-02T18:00:00-05:00"
+  },
+  "minutos_demora": 120,
+  "referencia": {
+   "tipo": "ruta",
+   "id": 17
+  },
+  "contexto": {
+   "ruta": "Sincelejo - San Pedro",
+   "municipio": "San Pedro"
+  },
+  "descripcion": "Se desvió por carretera alterna para evitar un bloqueo",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.28093,
+    9.33659
+   ]
+  },
+  "detalle": {
+   "traza_gps": [
+    {
+     "lon": -75.28093,
+     "lat": 9.33659,
+     "minuto": 0
+    },
+    {
+     "lon": -75.27092999999999,
+     "lat": 9.344589999999998,
+     "minuto": 15
+    },
+    {
+     "lon": -75.26093,
+     "lat": 9.35259,
+     "minuto": 30
+    }
+   ]
+  }
+ },
+ {
+  "_id": "evt-000078",
+  "evento_id_mysql": 78,
+  "tipo": "DIFICULTAD_ACCESO",
+  "fecha": {
+   "$date": "2026-10-02T00:00:00-05:00"
+  },
+  "minutos_demora": 30,
+  "referencia": {
+   "tipo": "ruta",
+   "id": 9
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Coveñas",
+   "municipio": "Coveñas"
+  },
+  "descripcion": "No se pudo entrar a la vereda porque el camino destapado estaba enlodado",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.63625,
+    9.38903
+   ]
+  },
+  "detalle": {
+   "tipo_via": "puente de madera",
+   "intentos": 1
+  }
+ },
+ {
+  "_id": "evt-000079",
+  "evento_id_mysql": 79,
+  "tipo": "CAMBIO_RUTA",
+  "fecha": {
+   "$date": "2026-08-16T21:00:00-05:00"
+  },
+  "minutos_demora": 180,
+  "referencia": {
+   "tipo": "ruta",
+   "id": 15
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Sincé",
+   "municipio": "Sincé"
+  },
+  "descripcion": "Cambio de ruta por cierre de la vía principal, se tomó la variante",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.25027,
+    9.26885
+   ]
+  },
+  "detalle": {
+   "traza_gps": [
+    {
+     "lon": -75.25027,
+     "lat": 9.26885,
+     "minuto": 0
+    },
+    {
+     "lon": -75.24027,
+     "lat": 9.27685,
+     "minuto": 15
+    },
+    {
+     "lon": -75.23027,
+     "lat": 9.28485,
+     "minuto": 30
+    },
+    {
+     "lon": -75.22027,
+     "lat": 9.29285,
+     "minuto": 45
+    }
+   ]
+  }
+ },
+ {
+  "_id": "evt-000080",
+  "evento_id_mysql": 80,
+  "tipo": "CLIMA",
+  "fecha": {
+   "$date": "2026-11-15T22:00:00-05:00"
+  },
+  "minutos_demora": 120,
+  "referencia": {
+   "tipo": "ruta",
+   "id": 18
+  },
+  "contexto": {
+   "ruta": "Sincelejo - El Roble",
+   "municipio": "El Roble"
+  },
+  "descripcion": "Lluvias intensas dejaron el camino destapado en mal estado",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.28416,
+    9.19095
+   ]
+  },
+  "detalle": {
+   "fenomeno": "tormenta eléctrica",
+   "nivel_agua_cm": 35,
+   "via_destapada": true
+  }
+ },
+ {
+  "_id": "evt-000081",
+  "evento_id_mysql": 81,
+  "tipo": "CAMBIO_RUTA",
+  "fecha": {
+   "$date": "2026-09-22T18:00:00-05:00"
+  },
+  "minutos_demora": 120,
+  "referencia": {
+   "tipo": "ruta",
+   "id": 21
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Majagual",
+   "municipio": "Majagual"
+  },
+  "descripcion": "Cambio de ruta por cierre de la vía principal, se tomó la variante",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -74.72577,
+    8.64186
+   ]
+  },
+  "detalle": {
+   "traza_gps": [
+    {
+     "lon": -74.72577,
+     "lat": 8.64186,
+     "minuto": 0
+    },
+    {
+     "lon": -74.71576999999999,
+     "lat": 8.649859999999999,
+     "minuto": 15
+    },
+    {
+     "lon": -74.70577,
+     "lat": 8.65786,
+     "minuto": 30
+    },
+    {
+     "lon": -74.69577,
+     "lat": 8.665859999999999,
+     "minuto": 45
+    },
+    {
+     "lon": -74.68576999999999,
+     "lat": 8.67386,
+     "minuto": 60
+    },
+    {
+     "lon": -74.67577,
+     "lat": 8.681859999999999,
+     "minuto": 75
+    }
+   ]
+  }
+ },
+ {
+  "_id": "evt-000082",
+  "evento_id_mysql": 82,
+  "tipo": "BLOQUEO_VIA",
+  "fecha": {
+   "$date": "2026-07-11T13:00:00-05:00"
+  },
+  "minutos_demora": 60,
+  "referencia": {
+   "tipo": "ruta",
+   "id": 15
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Sincé",
+   "municipio": "Sincé"
+  },
+  "descripcion": "Cierre temporal de la vía por accidente de otro vehículo",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.25252,
+    9.26939
+   ]
+  },
+  "detalle": {
+   "causa": "manifestación comunitaria",
+   "demora_estimada_min": 60,
+   "autoridad_informada": null
+  }
+ },
+ {
+  "_id": "evt-000083",
+  "evento_id_mysql": 83,
+  "tipo": "CAMBIO_RUTA",
+  "fecha": {
+   "$date": "2026-09-17T22:00:00-05:00"
+  },
+  "minutos_demora": 90,
+  "referencia": {
+   "tipo": "ruta",
+   "id": 9
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Coveñas",
+   "municipio": "Coveñas"
+  },
+  "descripcion": "Cambio de ruta por cierre de la vía principal, se tomó la variante",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.50924,
+    9.34411
+   ]
+  },
+  "detalle": {
+   "traza_gps": [
+    {
+     "lon": -75.50924,
+     "lat": 9.34411,
+     "minuto": 0
+    },
+    {
+     "lon": -75.49924,
+     "lat": 9.35211,
+     "minuto": 15
+    },
+    {
+     "lon": -75.48924000000001,
+     "lat": 9.36011,
+     "minuto": 30
+    },
+    {
+     "lon": -75.47924,
+     "lat": 9.36811,
+     "minuto": 45
+    }
+   ]
+  }
+ },
+ {
+  "_id": "evt-000084",
+  "evento_id_mysql": 84,
+  "tipo": "DIFICULTAD_ACCESO",
+  "fecha": {
+   "$date": "2026-06-27T01:00:00-05:00"
+  },
+  "minutos_demora": 90,
+  "referencia": {
+   "tipo": "ruta",
+   "id": 9
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Coveñas",
+   "municipio": "Coveñas"
+  },
+  "descripcion": "Calle cerrada por evento del barrio, se entregó a una cuadra",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.48703,
+    9.33626
+   ]
+  },
+  "detalle": {
+   "tipo_via": "puente de madera",
+   "intentos": 2
+  }
+ },
+ {
+  "_id": "evt-000085",
+  "evento_id_mysql": 85,
+  "tipo": "BLOQUEO_VIA",
+  "fecha": {
+   "$date": "2026-07-21T15:00:00-05:00"
+  },
+  "minutos_demora": 120,
+  "referencia": {
+   "tipo": "ruta",
+   "id": 11
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Ovejas",
+   "municipio": "Ovejas"
+  },
+  "descripcion": "Bloqueo de la vía por manifestación de la comunidad, se esperó cerca de tres horas",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.26407,
+    9.47786
+   ]
+  },
+  "detalle": {
+   "causa": "protesta de mototaxistas",
+   "demora_estimada_min": 120,
+   "autoridad_informada": null
+  }
+ },
+ {
+  "_id": "evt-000086",
+  "evento_id_mysql": 86,
+  "tipo": "BLOQUEO_VIA",
+  "fecha": {
+   "$date": "2026-10-02T18:00:00-05:00"
+  },
+  "minutos_demora": 90,
+  "referencia": {
+   "tipo": "ruta",
+   "id": 21
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Majagual",
+   "municipio": "Majagual"
+  },
+  "descripcion": "Bloqueo de la vía por manifestación de la comunidad, se esperó cerca de tres horas",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -74.78137,
+    8.69671
+   ]
+  },
+  "detalle": {
+   "causa": "accidente de terceros",
+   "demora_estimada_min": 90,
+   "autoridad_informada": null
+  }
+ },
+ {
+  "_id": "evt-000087",
+  "evento_id_mysql": 87,
+  "tipo": "BLOQUEO_VIA",
+  "fecha": {
+   "$date": "2026-07-31T23:00:00-05:00"
+  },
+  "minutos_demora": 120,
+  "referencia": {
+   "tipo": "ruta",
+   "id": 11
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Ovejas",
+   "municipio": "Ovejas"
+  },
+  "descripcion": "Paso restringido por derrumbe parcial en la carretera, se habilitó un carril tras varias horas",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.25066,
+    9.49522
+   ]
+  },
+  "detalle": {
+   "causa": "protesta de mototaxistas",
+   "demora_estimada_min": 120,
+   "autoridad_informada": null
+  }
+ },
+ {
+  "_id": "evt-000088",
+  "evento_id_mysql": 88,
+  "tipo": "CLIMA",
+  "fecha": {
+   "$date": "2026-07-09T01:00:00-05:00"
+  },
+  "minutos_demora": 240,
+  "referencia": {
+   "tipo": "ruta",
+   "id": 17
+  },
+  "contexto": {
+   "ruta": "Sincelejo - San Pedro",
+   "municipio": "San Pedro"
+  },
+  "descripcion": "Lluvias intensas dejaron el camino destapado en mal estado",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.18829,
+    9.36187
+   ]
+  },
+  "detalle": {
+   "fenomeno": "aguacero",
+   "nivel_agua_cm": null,
+   "via_destapada": false
+  }
+ },
+ {
+  "_id": "evt-000089",
+  "evento_id_mysql": 89,
+  "tipo": "CAMBIO_RUTA",
+  "fecha": {
+   "$date": "2026-11-18T17:00:00-05:00"
+  },
+  "minutos_demora": 180,
+  "referencia": {
+   "tipo": "ruta",
+   "id": 13
+  },
+  "contexto": {
+   "ruta": "Sincelejo - Colosó",
+   "municipio": "Colosó"
+  },
+  "descripcion": "Se desvió por carretera alterna para evitar un bloqueo",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.36506,
+    9.44392
+   ]
+  },
+  "detalle": {
+   "traza_gps": [
+    {
+     "lon": -75.36506,
+     "lat": 9.44392,
+     "minuto": 0
+    },
+    {
+     "lon": -75.35506,
+     "lat": 9.45192,
+     "minuto": 15
+    },
+    {
+     "lon": -75.34506,
+     "lat": 9.45992,
+     "minuto": 30
+    }
+   ]
+  }
+ },
+ {
+  "_id": "evt-000090",
+  "evento_id_mysql": 90,
+  "tipo": "DIFICULTAD_ACCESO",
+  "fecha": {
+   "$date": "2026-07-14T19:00:00-05:00"
+  },
+  "minutos_demora": 30,
+  "referencia": {
+   "tipo": "ruta",
+   "id": 14
+  },
+  "contexto": {
+   "ruta": "Sincelejo - San Juan de Betulia",
+   "municipio": "San Juan de Betulia"
+  },
+  "descripcion": "El puente de madera de la vereda no soporta el peso del camión",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.30147,
+    9.28554
+   ]
+  },
+  "detalle": {
+   "tipo_via": "destapada",
+   "intentos": 2
+  }
+ },
+ {
+  "_id": "evt-000091",
+  "evento_id_mysql": 91,
+  "tipo": "DIFICULTAD_ACCESO",
+  "fecha": {
+   "$date": "2026-06-24T18:00:00-05:00"
+  },
+  "minutos_demora": 240,
+  "referencia": {
+   "tipo": "ruta",
+   "id": 10
+  },
+  "contexto": {
+   "ruta": "Sincelejo - San Onofre",
+   "municipio": "San Onofre"
+  },
+  "descripcion": "La dirección de entrega no coincidía y el destinatario no contestaba",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.51,
+    9.68975
+   ]
+  },
+  "detalle": {
+   "tipo_via": "destapada",
+   "intentos": 1
+  }
+ },
+ {
+  "_id": "evt-000092",
+  "evento_id_mysql": 92,
+  "tipo": "CLIMA",
+  "fecha": {
+   "$date": "2026-09-25T19:00:00-05:00"
+  },
+  "minutos_demora": 60,
+  "referencia": {
+   "tipo": "ruta",
+   "id": 17
+  },
+  "contexto": {
+   "ruta": "Sincelejo - San Pedro",
+   "municipio": "San Pedro"
+  },
+  "descripcion": "Aguacero fuerte con poca visibilidad, se redujo la velocidad",
+  "ubicacion": {
+   "type": "Point",
+   "coordinates": [
+    -75.29228,
+    9.3335
+   ]
+  },
+  "detalle": {
+   "fenomeno": "aguacero",
+   "nivel_agua_cm": 35,
+   "via_destapada": false
+  }
+ }
+]
